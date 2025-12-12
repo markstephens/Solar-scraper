@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Solar Data Grabber",
+  "version": "1.0",
+  "description": "Attaches a debugger to a tab to inspect network data from a solar service.",
+  "permissions": [
+    "debugger",
+    "activeTab",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.soliscloud.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Solar Debugger</title>
+  <style>
+    body { font-family: sans-serif; width: 200px; text-align: center; padding: 10px; }
+    button { width: 100%; padding: 8px; margin-bottom: 8px; border: 1px solid #ccc; border-radius: 4px; cursor: pointer; }
+    #attachBtn { background-color: #4CAF50; color: white; }
+    #detachBtn { background-color: #f44336; color: white; }
+    #status { font-size: 0.9em; color: #555; }
+  </style>
+</head>
+<body>
+  <h3>Solar Data Grabber</h3>
+  <button id="attachBtn">Attach to this Tab</button>
+  <button id="detachBtn">Detach from this Tab</button>
+  <div id="status">Status: Detached</div>
+  <script src="popup.js"></script>
+</body>
+</html>
